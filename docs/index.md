@@ -134,7 +134,7 @@ footer { margin-top: 36px; color: #5a5a5a; font-size: 0.9rem; }
 
 <div class="more-guides">
 <h2>More guides</h2>
-<p>More from SUVAT Equations: our physics guides on GitBook and GitLab Pages.</p>
+<p>More from SUVAT Equations: our physics guide on <a href="https://suvat-final-velocity-equation-ce956d.gitlab.io/">GitLab Pages</a>.</p>
 </div>
 
 <footer>
